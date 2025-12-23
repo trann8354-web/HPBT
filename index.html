@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chàng trai à nay biết ngày gì không ???</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+
+<button id="mode-toggle" title="Chuyển đổi chế độ sáng/tối">🌙</button>
+<button id="music-btn" title="Phát/tạm dừng nhạc nền">🔇</button>
+
+<div class="container">
+  <h1>Chàng trai à nay biết ngày gì không ???</h1>
+  <img src="https://i.pinimg.com/originals/fa/29/e7/fa29e7242da5380065d18781de70e80a.gif" alt="Avatar" class="avatar" />
+
+  <h1>Cho anh 3s để mở ra coi á 😤</h1>
+
+  <div>
+    <button class="btn" id="open-gift-btn" aria-haspopup="dialog" aria-controls="popup" aria-expanded="false">Coi lẹ đi mà😏</button>
+    <button class="btn" id="exit-btn" aria-haspopup="dialog">Không thích coi á 😒</button>
+  </div>
+</div>
+
+<div class="popup" id="exit-popup" role="alertdialog" aria-modal="true">
+  <center><img src="https://gifdb.com/images/thumbnail/bubu-happy-dudu-mcruqb7z5ltuz8y5.gif" alt="Xin lỗi anh mà"/></center>
+  <h2>Ê bé giỡn á 😢</h2>
+  <p>Bấm mở coi đi mà, năn nỉ á 🥺</p>
+  <button class="close-btn" id="close-exit-btn">Ok bé iu😁</button>
+</div>
+
+<div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-describedby="popup-desc">
+  <center><img src="https://gifdb.com/images/high/bubu-dudu-milk-sips-715zn9pe6tnyrs25.gif" alt="Quà sinh nhật của anh này" /></center>
+  <h2 id="popup-title">Bất ngờ chưa ông già!</h2>
+  <div id="typing-text" aria-live="polite" aria-atomic="true"></div>
+  <button class="close-btn" id="close-popup-btn">Đóng</button>
+</div>
+<canvas id="fireworks"></canvas>
+
+<audio id="bg-music" autoplay loop>
+  <source src="./style/HPBD.mp3" type="audio/mpeg" />
+</audio>
+
+<div class="popup" id="guess-age-popup">
+  <center><img src="https://i.pinimg.com/originals/1f/9d/f0/1f9df0df39f08141a128b81c4c3a1a7e.gif" alt="Guess age" style="width: 120px;"/></center>
+  <h2>Tuấn Kiệt khai tuổi thật đi 🤨</h2>
+  <div style="display: flex; justify-content: center; gap: 10px; margin-top: 20px;">
+    <button class="btn age-btn" data-age="16">24 tuổi</button>
+    <button class="btn age-btn" data-age="17">23 tuổi</button>
+    <button class="btn age-btn" data-age="18">25 tuổi</button>
+  </div>
+</div>
+<script src="./style/script.js"></script>
+</body>
+</html>
